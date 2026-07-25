@@ -1,0 +1,6 @@
+{
+  "name": "Lachini Vineyards",
+  "description": "Artisanal Pinot Noir & Oregon Estate Winery e-commerce, tasting room bookings, and wine club experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
